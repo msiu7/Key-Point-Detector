@@ -1,10 +1,10 @@
 import cv2
-from processing import processing
+from processing import Processing
 
 #get video from the first device on the computer
 cap = cv2.VideoCapture(0)
 
-processor = processing()
+processor = Processing()
 
 while cap.isOpened():
     ret, frame = cap.read()
